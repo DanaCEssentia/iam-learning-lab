@@ -1,0 +1,13 @@
+Employee ID,Name,Department,Employment Status,System,Access Level,Last Login,Finding,Reason
+E001,Test User Avery,HR,Active,Payroll,Standard,2026-12-01,No issue found,"Active, recent login, standard access"
+E002,Test User Blake,IT,Active,Cloud Console,Admin,2026-12-03,No issue found,Admin is allowed because Blake is in IT
+E003,Test User Casey,Finance,Terminated,Payroll,Standard,2026-10-15,Remove access,Terminated but still has access
+E004,Test User Devon,Marketing,Active,Cloud Console,Admin,2026-11-28,Excess access: review,Marketing employee has Admin access. Admin normally limited to IT.
+E005,Test User Emery,Finance,Active,Accounting,Standard,2026-06-10,Inactive: verify need,Last login June 10 is more than 90 days ago
+E006,Test User Finley,IT,Terminated,Cloud Console,Admin,2026-11-30,Remove access,Recent login after termination: investigate
+E007,Test User Gray,HR,Active,HR Records,Standard,2026-12-02,No issue found,"Active, standard access"
+E008,Test User Harper,Sales,Active,Customer Database,Standard,2026-11-20,No issue found,"Active, standard access"
+E009,Test User Indy,Sales,Active,Payroll,Admin,2026-12-01,Excess access: review,Sales employee has Admin access on Payroll
+E010,Test User Jordan,Marketing,Active,Email,Standard,2026-08-01,Inactive: verify need,Last login Aug 1 is more than 90 days ago.
+E011,Test User Kai,IT,Active,Email,Standard,2026-12-03,No issue found,"Active, recent login, standard access"
+E012,Test User Lane,Finance,Terminated,Accounting,Standard,2026-07-22,Remove access,"Terminated, and last login July 22 is more than 90 days ago. "
